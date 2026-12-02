@@ -1,0 +1,15 @@
+# ESEMPIO INVENTATO: indirizzi e nomi NON appartengono all'impianto di prova.
+# Identificare e verificare i propri dispositivi prima di usare questa configurazione.
+allinea: false
+tentativi: 0
+carichi:
+  - entita: light.rele_muro_esempio
+    indirizzo: "2.1.10"
+    blocco: 3
+    modello: "muro"
+    gruppo: "2/1/10"
+  - entita: switch.rele_din_esempio
+    indirizzo: "2.1.20"
+    blocco: 2
+    modello: "01851.2"
+    gruppo: "2/1/20"

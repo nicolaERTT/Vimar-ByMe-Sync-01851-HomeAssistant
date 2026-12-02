@@ -1,0 +1,2 @@
+# Aggiungere alla configurazione esistente, senza duplicare la chiave.
+byme_sync: !include byme_sync.yaml
